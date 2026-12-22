@@ -124,14 +124,24 @@ h1{font-size:clamp(42px,5.4vw,52px)}
 <div><h2>Education</h2><dl><dt>Bachelor of Engineering (S1), Industrial Engineering</dt><dd>Pasundan University, Bandung<br>Sep 2014 to Jun 2019</dd><dt>Languages</dt><dd>Indonesian, native<br>English, intermediate</dd></dl></div></div></section>
 
 <style>
-#contact{background:var(--orange);color:#10163a}
-#contact .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 48px;align-items:center}
-#contact a.m{display:inline-block;font:700 clamp(23px,3.6vw,38px)/1.2 "Barlow Semi Condensed",sans-serif;margin-top:14px;overflow-wrap:anywhere}
-.act{display:flex;flex-wrap:wrap;gap:12px}#contact .btn{background:#10163a;color:#fff}#contact :focus-visible{outline-color:#10163a}
-@media(max-width:760px){#contact .in{grid-template-columns:minmax(0,1fr)}}
+#contact{background:var(--blue);padding:26px max(5vw,16px) 0;overflow:hidden}
+.truck{display:flex;align-items:flex-end;max-width:1240px;margin:auto;position:relative;z-index:1}
+.trailer{flex:1;position:relative;margin-bottom:22px;background:#fff;color:#10163a;border-radius:5px 5px 0 0;border-bottom:8px solid #10163a;padding:14px 22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.trailer::before,.trailer::after{content:"";position:absolute;left:26px;bottom:-30px;width:126px;height:38px;background:radial-gradient(circle,#8ea4ff 0 6px,#10163a 6.5px 18px,#0000 18.5px) 0 0/42px 38px}
+.trailer::before{left:auto;right:20px;width:84px}
+.trailer h2{font-size:22px}
+.trailer a.m{display:inline-block;font:600 18px/1.3 Barlow,sans-serif;margin-top:4px;overflow-wrap:anywhere}
+.act{display:flex;flex-wrap:wrap;gap:8px}.act .btn{min-height:44px;padding:0 16px;font-size:16px}
+.trailer :focus-visible{outline-color:#1d3fd1}
+.cab{flex:none;width:112px;margin:0 0 0 5px;display:block}
+.road{height:30px;margin:0 calc(-1*max(5vw,16px));background:linear-gradient(90deg,#ffd21f 0 36px,#0000 36px) 0 60%/72px 4px repeat-x,#10163a;animation:road 1.6s linear infinite}
+@keyframes road{to{background-position:-72px 60%}}
+@media(max-width:860px){.cab{width:88px}.trailer{padding:12px 16px;gap:12px}.trailer h2{font-size:20px}}
+@media(max-width:640px){.cab{width:72px;margin-left:3px}.trailer{padding:14px}.trailer::after{left:14px}.trailer::before{right:10px}.act .btn{padding:0 13px}}
 </style>
-<footer class="band" id="contact"><div class="in"><div><h2>Need a steadier warehouse?</h2><a class="m" id="mail" href="mailto:adityarmdhn297@gmail.com">adityarmdhn297@gmail.com</a></div>
-<div class="act"><button class="btn" id="copy" aria-live="polite">Copy email</button><a class="btn" href="https://linkedin.com/in/adityarrr">LinkedIn profile</a></div></div></footer>
+<footer id="contact"><div class="truck"><div class="trailer"><div><h2>Need a steadier warehouse?</h2><a class="m" id="mail" href="mailto:adityarmdhn297@gmail.com">adityarmdhn297@gmail.com</a></div>
+<div class="act"><button class="btn" id="copy" aria-live="polite">Copy email</button><a class="btn" href="https://linkedin.com/in/adityarrr">LinkedIn</a></div></div>
+<svg class="cab" viewBox="0 0 112 112" aria-hidden="true"><path d="M0 84h112v10H0z" fill="#10163a"/><path d="M8 88V16q0-8 8-8h48q8 0 12 7l16 33 12 5q6 3 6 9v26z" fill="#ff7a1a"/><path d="M8 72h102v16H8z" fill="#c9540a"/><path d="M42 18h20q5 0 7 4l13 27H42z" fill="#d5deff"/><path d="M50 18h8L48 49h-6v-6z" fill="#fff"/><path d="M36 14v70" stroke="#c9540a" stroke-width="2"/><path d="M42 58h11" stroke="#10163a" stroke-width="4" stroke-linecap="round"/><path d="M102 62h8v9h-8z" fill="#ffd21f"/><circle cx="76" cy="93" r="18" fill="#10163a"/><circle cx="76" cy="93" r="6" fill="#8ea4ff"/></svg></div><div class="road"></div></footer>
 
 <script>
 {
