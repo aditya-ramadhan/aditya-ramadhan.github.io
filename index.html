@@ -108,7 +108,7 @@ h1{font-size:clamp(42px,5.4vw,52px)}
 .beam{height:16px;background:var(--orange);margin:0 -16px;border-bottom:4px solid #c9540a}
 .pal{height:12px;margin-top:0;background:repeating-linear-gradient(90deg,#a87842 0 26px,#0000 26px 62px) bottom/100% 8px no-repeat,linear-gradient(#c5945a,#c5945a) top/100% 4px no-repeat}
 </style>
-<section class="band" id="skills"><div class="in"><h2>Skills, by the shelf</h2><p style="margin-top:12px">Choose an employer to see which ones I used there, going by the roles above.</p>
+<section class="band" id="skills"><div class="in"><h2>Skills, by the shelf</h2><p style="margin-top:12px">Choose an employer to see which ones I used there.</p>
 <div class="pick" id="pick"><button id="p-all" aria-pressed="true" data-k="">All</button><button id="p-e" aria-pressed="false" data-k="e">Enseval</button><button id="p-h" aria-pressed="false" data-k="h">Hwaseung</button><button id="p-m" aria-pressed="false" data-k="m">Malindo</button></div>
 <div class="rack" id="rack"></div></div></section>
 
@@ -173,7 +173,7 @@ s+=`<path d="M584 522v-62q0-20 20-20h8q20 0 20 20v62z" fill="#ffd21f"/>${R(584,4
 s+=`<circle cx="650" cy="580" r="18" fill="#10163a"/><circle cx="650" cy="580" r="7" fill="#9db0ff"/>`+R(636,512,36,20,'#fff')+R(642,519,24,5,'#1d3fd1');
 document.getElementById('pic').innerHTML=s;
 
-const S=[['Warehouse and quality standards',[['Inbound/outbound and inventory control','ehm'],['FIFO','m'],['Cycle count and stock opname','eh'],['Cold chain',''],['GDP',''],['CDOB','e'],['CDAKB','e'],['HACCP',''],['5S','ehm']]],
+const S=[['Warehouse and quality standards',[['Inbound/outbound and inventory control','ehm'],['FIFO','ehm'],['Cycle count and stock opname','ehm'],['Cold chain','e'],['GDP',''],['CDOB','e'],['CDAKB','e'],['HACCP','m'],['5S','ehm']]],
 ['Systems and tools',[['WMS Oracle','e'],['APEX handheld','e'],['Microsoft Dynamics AX','m'],['SAP',''],['Excel macros and data reporting','m'],['Microsoft Office','']]],
 ['HSE and problem solving',[["5 Why's",'e'],['Fishbone','e'],['Pareto analysis','e'],['HIRADC',''],['JSA',''],['Permit to Work (PTW)',''],['CSMS',''],['HSE plan',''],['OSHA regulations','']]]];
 document.getElementById('rack').innerHTML=S.map(([t,a])=>`<div class="shelf"><h3>${t}</h3><ul class="boxes">${a.map(([n,k])=>`<li data-u="${k}">${n}</li>`).join('')}</ul><div class="pal"></div><div class="beam"></div></div>`).join('');
